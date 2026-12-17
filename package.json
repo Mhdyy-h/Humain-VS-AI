@@ -1,0 +1,19 @@
+{
+  "name": "arene-humain-vs-ia",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "dev": "vite",
+    "test": "tsc && node --test \"src/*/*.test.ts\"",
+    "build": "tsc && vite build"
+  },
+  "dependencies": {
+    "@fontsource/comfortaa": "^5.3.1",
+    "zzfx": "^1.4.0"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4"
+  }
+}

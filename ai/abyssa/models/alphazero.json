@@ -1,0 +1,299 @@
+[
+ {
+  "decisions": 0,
+  "seconds": 0,
+  "games": 0,
+  "score": null,
+  "drops": null,
+  "loss": null,
+  "seul": {
+   "max": 428,
+   "median": 172,
+   "min": 21,
+   "drops": 61,
+   "finished_pct": 0.0
+  },
+  "avec_reflexion": {
+   "max": 1340,
+   "median": 1002,
+   "min": 245,
+   "drops": 171,
+   "finished_pct": 40.0
+  }
+ },
+ {
+  "decisions": 25000,
+  "seconds": 30,
+  "games": 198,
+  "score": 638,
+  "drops": 127,
+  "loss": [
+   1.609,
+   0.413
+  ],
+  "seul": {
+   "max": 476,
+   "median": 167,
+   "min": 40,
+   "drops": 59,
+   "finished_pct": 0.0
+  },
+  "avec_reflexion": {
+   "max": 1606,
+   "median": 1149,
+   "min": 357,
+   "drops": 180,
+   "finished_pct": 60.0
+  }
+ },
+ {
+  "decisions": 50000,
+  "seconds": 39,
+  "games": 356,
+  "score": 880,
+  "drops": 157,
+  "loss": [
+   1.6,
+   0.61
+  ],
+  "seul": {
+   "max": 366,
+   "median": 153,
+   "min": 16,
+   "drops": 55,
+   "finished_pct": 0.0
+  },
+  "avec_reflexion": {
+   "max": 1482,
+   "median": 1205,
+   "min": 454,
+   "drops": 190,
+   "finished_pct": 80.0
+  }
+ },
+ {
+  "decisions": 100000,
+  "seconds": 63,
+  "games": 731,
+  "score": 791,
+  "drops": 143,
+  "loss": [
+   1.551,
+   0.694
+  ],
+  "seul": {
+   "max": 632,
+   "median": 160,
+   "min": 20,
+   "drops": 57,
+   "finished_pct": 0.0
+  },
+  "avec_reflexion": {
+   "max": 1566,
+   "median": 1178,
+   "min": 311,
+   "drops": 185,
+   "finished_pct": 68.0
+  }
+ },
+ {
+  "decisions": 200000,
+  "seconds": 128,
+  "games": 1448,
+  "score": 790,
+  "drops": 143,
+  "loss": [
+   1.428,
+   0.726
+  ],
+  "seul": {
+   "max": 902,
+   "median": 330,
+   "min": 71,
+   "drops": 88,
+   "finished_pct": 0.0
+  },
+  "avec_reflexion": {
+   "max": 1618,
+   "median": 1247,
+   "min": 265,
+   "drops": 185,
+   "finished_pct": 73.0
+  }
+ },
+ {
+  "decisions": 400000,
+  "seconds": 244,
+  "games": 2719,
+  "score": 980,
+  "drops": 166,
+  "loss": [
+   1.304,
+   0.797
+  ],
+  "seul": {
+   "max": 1512,
+   "median": 743,
+   "min": 218,
+   "drops": 149,
+   "finished_pct": 24.0
+  },
+  "avec_reflexion": {
+   "max": 1617,
+   "median": 1295,
+   "min": 353,
+   "drops": 197,
+   "finished_pct": 92.0
+  }
+ },
+ {
+  "decisions": 700000,
+  "seconds": 444,
+  "games": 4467,
+  "score": 1069,
+  "drops": 177,
+  "loss": [
+   1.174,
+   0.884
+  ],
+  "seul": {
+   "max": 1417,
+   "median": 1084,
+   "min": 196,
+   "drops": 175,
+   "finished_pct": 54.0
+  },
+  "avec_reflexion": {
+   "max": 1680,
+   "median": 1304,
+   "min": 371,
+   "drops": 192,
+   "finished_pct": 82.0
+  }
+ },
+ {
+  "decisions": 1000000,
+  "seconds": 669,
+  "games": 6139,
+  "score": 1186,
+  "drops": 186,
+  "loss": [
+   1.052,
+   0.879
+  ],
+  "seul": {
+   "max": 1498,
+   "median": 1173,
+   "min": 73,
+   "drops": 184,
+   "finished_pct": 71.0
+  },
+  "avec_reflexion": {
+   "max": 1620,
+   "median": 1308,
+   "min": 580,
+   "drops": 196,
+   "finished_pct": 91.0
+  }
+ },
+ {
+  "decisions": 1500000,
+  "seconds": 1024,
+  "games": 8864,
+  "score": 1177,
+  "drops": 184,
+  "loss": [
+   0.957,
+   0.856
+  ],
+  "seul": {
+   "max": 1729,
+   "median": 1250,
+   "min": 347,
+   "drops": 194,
+   "finished_pct": 88.0
+  },
+  "avec_reflexion": {
+   "max": 1659,
+   "median": 1347,
+   "min": 473,
+   "drops": 196,
+   "finished_pct": 90.0
+  }
+ },
+ {
+  "decisions": 2000000,
+  "seconds": 1329,
+  "games": 11538,
+  "score": 1208,
+  "drops": 185,
+  "loss": [
+   0.89,
+   0.84
+  ],
+  "seul": {
+   "max": 1645,
+   "median": 1279,
+   "min": 392,
+   "drops": 191,
+   "finished_pct": 83.0
+  },
+  "avec_reflexion": {
+   "max": 1611,
+   "median": 1370,
+   "min": 419,
+   "drops": 195,
+   "finished_pct": 93.0
+  }
+ },
+ {
+  "decisions": 3000000,
+  "seconds": 2070,
+  "games": 16861,
+  "score": 1239,
+  "drops": 184,
+  "loss": [
+   0.832,
+   0.82
+  ],
+  "seul": {
+   "max": 1589,
+   "median": 1330,
+   "min": 522,
+   "drops": 196,
+   "finished_pct": 91.0
+  },
+  "avec_reflexion": {
+   "max": 1789,
+   "median": 1407,
+   "min": 533,
+   "drops": 196,
+   "finished_pct": 92.0
+  }
+ },
+ {
+  "decisions": 4000000,
+  "seconds": 2889,
+  "games": 22178,
+  "score": 1290,
+  "drops": 188,
+  "loss": [
+   0.794,
+   0.837
+  ],
+  "seul": {
+   "max": 1685,
+   "median": 1386,
+   "min": 355,
+   "drops": 196,
+   "finished_pct": 91.0
+  },
+  "avec_reflexion": {
+   "max": 1803,
+   "median": 1436,
+   "min": 540,
+   "drops": 198,
+   "finished_pct": 96.0
+  }
+ }
+]

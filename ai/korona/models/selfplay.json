@@ -1,0 +1,92 @@
+[
+ {
+  "round": 0,
+  "decisions": 0,
+  "games": 0,
+  "seconds": 26,
+  "vs_previous": 0.523,
+  "vs_robot": 0.0,
+  "game_seconds": 45,
+  "entropy": null
+ },
+ {
+  "round": 5,
+  "decisions": 1310720,
+  "games": 5779,
+  "seconds": 89,
+  "vs_previous": 0.918,
+  "vs_robot": 0.018,
+  "game_seconds": 26,
+  "entropy": 2.41
+ },
+ {
+  "round": 10,
+  "decisions": 2621440,
+  "games": 13855,
+  "seconds": 153,
+  "vs_previous": 0.854,
+  "vs_robot": 0.113,
+  "game_seconds": 36,
+  "entropy": 2.19
+ },
+ {
+  "round": 20,
+  "decisions": 5242880,
+  "games": 29261,
+  "seconds": 253,
+  "vs_previous": 0.973,
+  "vs_robot": 0.625,
+  "game_seconds": 37,
+  "entropy": 1.87
+ },
+ {
+  "round": 40,
+  "decisions": 10485760,
+  "games": 58431,
+  "seconds": 435,
+  "vs_previous": 0.998,
+  "vs_robot": 0.717,
+  "game_seconds": 31,
+  "entropy": 1.01
+ },
+ {
+  "round": 70,
+  "decisions": 18350080,
+  "games": 93194,
+  "seconds": 705,
+  "vs_previous": 0.971,
+  "vs_robot": 0.791,
+  "game_seconds": 39,
+  "entropy": 1.3
+ },
+ {
+  "round": 110,
+  "decisions": 28835840,
+  "games": 129455,
+  "seconds": 1059,
+  "vs_previous": 0.914,
+  "vs_robot": 0.803,
+  "game_seconds": 71,
+  "entropy": 1.84
+ },
+ {
+  "round": 160,
+  "decisions": 41943040,
+  "games": 192109,
+  "seconds": 1491,
+  "vs_previous": 0.971,
+  "vs_robot": 0.977,
+  "game_seconds": 15,
+  "entropy": 0.9
+ },
+ {
+  "round": 220,
+  "decisions": 57671680,
+  "games": 266327,
+  "seconds": 1993,
+  "vs_previous": 0.887,
+  "vs_robot": 1.0,
+  "game_seconds": 30,
+  "entropy": 1.63
+ }
+]

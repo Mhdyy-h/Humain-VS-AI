@@ -1,0 +1,79 @@
+@import '@fontsource/comfortaa/latin-700.css';
+
+* { box-sizing: border-box; margin: 0; }
+
+:root { --accent: #3DF5FF; --night: #0B0E2A; }
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+  background: var(--night);
+  color: #EDEBFF;
+  font: 700 16px/1.45 Comfortaa, ui-rounded, 'Trebuchet MS', sans-serif;
+  text-align: center;
+  touch-action: none;
+  overscroll-behavior: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+canvas { position: fixed; inset: 0; width: 100%; height: 100%; }
+
+/* Écran étroit : textes au-dessus et au-dessous du jeu (120 px réservés, voir resize() dans shell.ts). */
+header, footer {
+  position: fixed;
+  inset-inline: 0;
+  height: 120px;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  pointer-events: none;
+}
+header { top: env(safe-area-inset-top); }
+footer { bottom: env(safe-area-inset-bottom); }
+
+h1 { font-size: 44px; line-height: 1; letter-spacing: .06em; color: var(--accent); text-shadow: 0 0 28px color-mix(in srgb, var(--accent) 53%, transparent); }
+p { text-wrap: balance; color: #B8A9FF; font-size: 14px; }
+
+dl { display: flex; gap: 36px; font-size: 13px; color: #B8A9FF; }
+dd { margin: 0; font-size: 26px; line-height: 1.1; color: #FFD23F; }
+dd#ai { color: #B8A9FF; }
+
+button { font: inherit; color: inherit; border: 0; cursor: pointer; pointer-events: auto; }
+:is(button, a):focus-visible { outline: 3px solid #FFD23F; outline-offset: 3px; }
+
+#go { padding: 12px 34px; border-radius: 99px; background: var(--accent); color: var(--night); font-size: 18px; box-shadow: 0 0 30px color-mix(in srgb, var(--accent) 33%, transparent); }
+.icon {
+  position: fixed;
+  top: calc(10px + env(safe-area-inset-top));
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  background: none;
+  color: #B8A9FF;
+}
+.icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+#home { left: calc(10px + env(safe-area-inset-left)); }
+#mute { right: calc(10px + env(safe-area-inset-right)); }
+#mute[aria-pressed='false'] .off, #mute[aria-pressed='true'] .on { display: none; }
+
+[data-mode='play'] :is(h1, footer), [data-mode='over'] h1 { display: none; }
+[data-mode='play'] #msg, [data-mode='over'] #msg { font-size: 21px; color: #FFD23F; }
+
+/* Écran large : le jeu prend toute la hauteur, les textes vont sur les côtés. */
+@media (min-aspect-ratio: 3/2) {
+  header, footer { inset: 0 auto; width: calc((100vw - 100vh) / 2); height: 100%; gap: 14px; }
+  header { padding-left: max(20px, env(safe-area-inset-left)); }
+  footer { padding-right: max(20px, env(safe-area-inset-right)); }
+  /* LIANA : le personnage vole à gauche, l'annonce va dans l'eau. */
+  [data-game='liana'][data-mode='play'] header { inset: auto 0 0; width: 100%; height: 44px; }
+  footer { right: 0; }
+  header { left: 0; }
+  h1 { font-size: calc((100vw - 100vh) * .085); }
+  dl { flex-direction: column; gap: 12px; }
+}

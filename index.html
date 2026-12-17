@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0A0A1C">
+  <meta name="description" content="Six jeux, six IA entraînées pour y jouer. Qui est le plus fort ?">
+  <title>Humain vs IA</title>
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://humain-vs-ia.vercel.app/">
+  <meta property="og:title" content="Humain vs IA">
+  <meta property="og:description" content="Six jeux, six IA entraînées pour y jouer. Qui est le plus fort ?">
+  <meta property="og:image" content="https://humain-vs-ia.vercel.app/apercu.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230A0A1C'/><circle cx='11' cy='16' r='6' fill='%23FFD23F'/><rect x='17' y='10' width='11' height='12' rx='3' fill='%23B8A9FF'/></svg>">
+  <link rel="stylesheet" href="/src/arena/style.css">
+</head>
+<body>
+  <main>
+    <h1>Humain <span>vs</span> IA</h1>
+    <p class="score" aria-live="polite"><b id="human">0</b><i>à</i><b id="machine">6</b></p>
+    <p id="verdict"></p>
+
+    <ul>
+      <li>
+        <a href="./orbita.html" data-game="orbita" style="--accent: #3DF5FF; --night: #0B0E2A; --glow: #191450">
+          <svg viewBox="0 0 240 150" aria-hidden="true">
+            <g transform="translate(120 75)">
+              <g fill="none" stroke="#7B5CFF"><circle r="40" opacity=".6"/><circle r="62"/></g>
+              <circle r="21" fill="#FF8A3D"/><circle r="17.5" fill="#0B0E2A"/>
+              <g class="spin"><path d="M0-62A62 62 0 0 0-53.7-31" fill="none" stroke="#3DF5FF" stroke-width="5" stroke-linecap="round" opacity=".45"/><circle cy="-62" r="6" fill="#E8FEFF"/></g>
+              <g fill="#FF3D9A"><path d="M40 0l-9-5 4 5-4 5zM-44 43l10-1-5-9-2 5-6-1z"/><path d="M50 38l-3-9-7 6 5 1-1 6z"/></g>
+              <path d="M-36-17l1.6 4.4 4.4 1.6-4.4 1.6-1.6 4.4-1.6-4.4-4.4-1.6 4.4-1.6z" fill="#FFD23F"/>
+            </g>
+          </svg>
+          <h2>ORBITA</h2>
+          <p>Change d’orbite au dernier moment pour éviter les pointes.</p>
+          <p class="algo"><b>PPO</b> L’IA corrige peu à peu sa façon de jouer.</p>
+          <dl><div><dt>Toi</dt><dd class="you">0</dd></div><div><dt>IA</dt><dd class="ai"></dd></div></dl>
+        </a>
+      </li>
+      <li>
+        <a href="./prisma.html" data-game="prisma" style="--accent: #FF8FB1; --night: #150B24; --glow: #3A1650">
+          <svg viewBox="0 0 240 150" aria-hidden="true">
+            <g transform="translate(120 75)">
+              <g stroke-width="5" stroke-linecap="round" opacity=".9">
+                <path d="M0-75V-52" stroke="#FF4F64"/><path d="M110 63L47 27" stroke="#FFD23F"/><path d="M-110 63L-47 27" stroke="#35BDFF"/>
+              </g>
+              <g class="turn">
+                <path d="M0-32L27.7-16V16L0 32-27.7 16V-16z" fill="#2A1742" transform="rotate(30)"/>
+                <g stroke-width="7" stroke-linecap="round">
+                  <path d="M-15-32H15M15 32H-15" stroke="#FF4F64"/>
+                  <path d="M20.2-29L35.2-3M-20.2 29L-35.2 3" stroke="#35BDFF"/>
+                  <path d="M35.2 3L20.2 29M-35.2-3L-20.2-29" stroke="#FFD23F"/>
+                </g>
+              </g>
+            </g>
+          </svg>
+          <h2>PRISMA</h2>
+          <p>Tourne le cristal pour recevoir chaque rayon sur sa couleur.</p>
+          <p class="algo"><b>DQN</b> L’IA donne une note à chaque geste, et choisit la meilleure.</p>
+          <dl><div><dt>Toi</dt><dd class="you">0</dd></div><div><dt>IA</dt><dd class="ai"></dd></div></dl>
+        </a>
+      </li>
+      <li>
+        <a href="./liana.html" data-game="liana" style="--accent: #7CFFB2; --night: #04161A; --glow: #0F4A4C">
+          <svg viewBox="0 0 240 150" aria-hidden="true">
+            <path d="M0 132q15-5 30 0t30 0 30 0 30 0 30 0 30 0 30 0 30 0V150H0z" fill="#1FA898" opacity=".7"/>
+            <g fill="none" stroke="#7CFFB2" stroke-width="1.5" opacity=".4"><path d="M62 0q-8 18 0 34M176 0q8 20 0 42"/></g>
+            <g class="swing">
+              <path d="M62 34L108 92" stroke="#7CFFB2" stroke-width="2.5"/>
+              <circle cx="108" cy="92" r="17" fill="#9CFFF0" opacity=".2"/><circle cx="108" cy="92" r="9" fill="#EFFFFA"/>
+              <g fill="#06262B"><circle cx="108" cy="91" r="1.7"/><circle cx="113.500" cy="91" r="1.7"/></g>
+            </g>
+            <g fill="#7CFFB2"><path id="f" d="M62 24l3 6 7-1-4 5 4 5-7-1-3 6-3-6-7 1 4-5-4-5 7 1z"/><use href="#f" x="114" y="8"/></g>
+            <g fill="#FFE45C"><circle cx="142" cy="74" r="3"/><circle cx="198" cy="88" r="2.500"/></g>
+            <path d="M200 134q-3-14 0-26" stroke="#1E7A5A" stroke-width="4" fill="none"/><path d="M188 94q4 16 12 14 10 2 13-14-9 4-13 10-3-7-12-10z" fill="#FF3D6E"/>
+          </svg>
+          <h2>LIANA</h2>
+          <p>Accroche-toi, balance-toi, lâche au bon moment.</p>
+          <p class="algo"><b>Génétique</b> Les meilleures IA ont des enfants, les autres disparaissent.</p>
+          <dl><div><dt>Toi</dt><dd class="you">0</dd></div><div><dt>IA</dt><dd class="ai"></dd></div></dl>
+        </a>
+      </li>
+      <li>
+        <a href="./abyssa.html" data-game="abyssa" style="--accent: #FFB37A; --night: #041B3D; --glow: #0B4A86">
+          <svg viewBox="0 0 240 150" aria-hidden="true">
+            <path d="M40 12q10-6 20 0t20 0 20 0 20 0 20 0 20 0 20 0 20 0" fill="none" stroke="#BFE6FF" stroke-width="2.5" stroke-linecap="round"/>
+            <g fill="#0A2A5C" stroke-width="2">
+              <circle cx="80" cy="36" r="18" stroke="#B592FF"/><circle cx="120" cy="36" r="18" stroke="#FFD447"/><circle cx="160" cy="36" r="18" stroke="#4FB4FF"/>
+              <circle cx="80" cy="76" r="18" stroke="#FF5FA8"/><circle cx="160" cy="76" r="18" stroke="#62D35B"/>
+            </g>
+            <g fill="none" stroke="#8E62F0" stroke-width="2" stroke-linecap="round"><path d="M74 40q-3 4 0 8M80 41v8M86 40q3 4 0 8"/></g>
+            <path d="M69 40c0-17 22-17 22 0z" fill="#B592FF"/>
+            <path id="s" d="M120 25l3.500 7.500 8 1-6 5.500 1.500 8-7-4-7 4 1.500-8-6-5.500 8-1z" fill="#FFD447" stroke="#FFD447" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M160 27c7 0 6 6 13 9-6 1-8 6-13 7-5-1-7-6-13-7 7-3 6-9 13-9z" fill="#4FB4FF"/><path d="M160 43q2 4 0 7" stroke="#4FB4FF" stroke-width="2" fill="none"/>
+            <path d="M72 79q-2 6-5 6M77 80v7M83 80v7M88 79q2 6 5 6" stroke="#E33C87" stroke-width="3.500" fill="none" stroke-linecap="round"/><path d="M70 80c-4-17 24-17 20 0z" fill="#FF5FA8"/>
+            <path d="M149 79c1-14 18-14 20 0z" fill="#2E9950"/><circle cx="171" cy="75" r="4" fill="#8BEA7D"/><path d="M153 80l-3 5M165 80l3 5" stroke="#8BEA7D" stroke-width="3" stroke-linecap="round"/>
+            <g class="rise"><circle cx="120" cy="36" r="18" fill="#0A2A5C" stroke="#FFD447" stroke-width="2"/><use href="#s"/></g>
+            <g fill="#0A1730"><circle cx="76.500" cy="36" r="1.600"/><circle cx="83.500" cy="36" r="1.600"/><circle cx="117" cy="35.500" r="1.600"/><circle cx="123" cy="35.500" r="1.600"/><circle cx="157" cy="32" r="1.300"/><circle cx="163" cy="32" r="1.300"/><circle cx="76.500" cy="75" r="1.800"/><circle cx="83.500" cy="75" r="1.800"/><circle cx="172" cy="74" r="1.200"/></g>
+          </svg>
+          <h2>ABYSSA</h2>
+          <p>Réunis les bulles pareilles, du plancton jusqu’à la baleine.</p>
+          <p class="algo"><b>AlphaZero</b> L’IA imagine la suite avant chaque coup.</p>
+          <dl><div><dt>Toi</dt><dd class="you">0</dd></div><div><dt>IA</dt><dd class="ai"></dd></div></dl>
+        </a>
+      </li>
+      <li>
+        <a href="./deriva.html" data-game="deriva" style="--accent: #E6FF4A; --night: #0D0A1E; --glow: #3B1566">
+          <svg viewBox="0 0 240 150" aria-hidden="true">
+            <path d="M70 160C70 105 170 105 170 60 170 40 165 20 165-10" fill="none" stroke="#06040F" stroke-width="58"/>
+            <path d="M70 160C70 105 170 105 170 60 170 40 165 20 165-10" fill="none" stroke="#1C1830" stroke-width="46"/>
+            <g fill="none" stroke-width="3" stroke-linecap="round"><path d="M47 160C47 88 147 92 147 58 147 40 142 20 142-10" stroke="#3DE8FF"/><path d="M93 160C95 122 193 118 193 60 193 40 188 20 188-10" stroke="#FF3D9A"/></g>
+            <path d="M70 160C70 105 170 105 170 60 170 40 165 20 165-10" fill="none" stroke="#5B4F8C" stroke-width="2" stroke-dasharray="9 8"/>
+            <g class="drive">
+              <path d="M-5-13L-21-62H21L5-13z" fill="#FFF6D8" opacity=".2"/>
+              <path d="M-7 14C-9 5-8-8-6-14Q0-19 6-14C8-8 9 5 7 14Q0 17-7 14z" fill="#E6FF4A"/><path d="M-5-5Q0-9 5-5L4 7Q0 9-4 7z" fill="#17122B"/><path d="M-6 13h3.500M2.500 13h3.500" stroke="#FF2D45" stroke-width="2.500"/>
+            </g>
+          </svg>
+          <h2>DERIVA</h2>
+          <p>Dérape sous la pluie, au ras des murs, sans les toucher.</p>
+          <p class="algo"><b>SAC</b> L’IA dose le volant et la pédale au lieu de choisir un bouton.</p>
+          <dl><div><dt>Toi</dt><dd class="you">0</dd></div><div><dt>IA</dt><dd class="ai"></dd></div></dl>
+        </a>
+      </li>
+      <li>
+        <a href="./korona.html" data-game="korona" style="--accent: #FFC94A; --night: #1E1026; --glow: #6B2C4F">
+          <svg viewBox="0 0 240 150" aria-hidden="true">
+            <g stroke-width="3">
+              <path d="M62 92l14 4 5 13-8 12-15 2-11-10 2-15z" fill="#5E4415" stroke="#FFC94A"/><path d="M182 24l12 6 3 14-11 9-14-2-7-12 6-12z" fill="#164A66" stroke="#62D2FF"/>
+              <path d="M122 60l11 5 3 11-9 9-12-1-6-11 4-10z" fill="#4A3A4C" stroke="#B9A6B8"/><path d="M60 28l10 4 3 10-8 8-11-1-6-9 4-9z" fill="#4A3A4C" stroke="#B9A6B8"/><path d="M186 96l10 4 3 10-8 8-11-1-6-9 4-9z" fill="#4A3A4C" stroke="#B9A6B8"/>
+            </g>
+            <path d="M55 113v-11l5 4 4-7 4 7 5-4v11z" fill="#FFC94A"/><path d="M174 46v-11l5 4 4-7 4 7 5-4v11z" fill="#62D2FF"/>
+            <g class="fly1" fill="#FFC94A"><circle r="2.600"/><circle cx="-7" cy="3" r="2"/><circle cx="-4" cy="-5" r="2"/><circle cx="-11" cy="-1" r="1.700"/><circle cx="4" cy="5" r="1.700"/></g>
+            <g class="fly2" fill="#62D2FF"><circle r="2.600"/><circle cx="7" cy="3" r="2"/><circle cx="4" cy="-5" r="2"/><circle cx="11" cy="1" r="1.700"/></g>
+          </svg>
+          <h2>KORONA</h2>
+          <p>Envoie tes lucioles prendre les îles. L’IA joue en face, en direct.</p>
+          <p class="algo"><b>Self-play</b> L’IA s’est entraînée contre elle-même.</p>
+          <dl><div><dt>Battus</dt><dd class="you">0</dd></div><div><dt>Niveaux</dt><dd class="ai"></dd></div></dl>
+        </a>
+      </li>
+    </ul>
+  </main>
+  <script type="module" src="/src/arena/main.ts"></script>
+</body>
+</html>

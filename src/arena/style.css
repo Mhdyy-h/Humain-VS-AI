@@ -1,0 +1,92 @@
+@import '@fontsource/comfortaa/latin-700.css';
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 28px 18px calc(28px + env(safe-area-inset-bottom));
+  background: radial-gradient(120% 70% at 50% 0, #24184F, #0A0A1C 70%) fixed #0A0A1C;
+  color: #EDEBFF;
+  font: 700 15px/1.45 Comfortaa, ui-rounded, 'Trebuchet MS', sans-serif;
+  text-align: center;
+}
+main { width: 100%; max-width: 1060px; }
+
+h1 { font-size: clamp(34px, 7vw, 58px); line-height: 1.1; color: #FFD23F; }
+h1 span { color: #EDEBFF; font-size: .5em; vertical-align: .25em; }
+a { -webkit-tap-highlight-color: transparent; }
+.score { display: flex; justify-content: center; align-items: baseline; gap: 14px; margin-top: 10px; font-size: 46px; line-height: 1; }
+.score i { font-style: normal; font-size: 16px; }
+.score b { font-weight: inherit; }
+#human { color: #FFD23F; }
+#machine { color: #B8A9FF; }
+#verdict { margin: 8px 0 26px; color: #C9C2EE; }
+
+ul { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; list-style: none; }
+@media (min-width: 620px) { ul { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 960px) { ul { grid-template-columns: repeat(3, 1fr); } }
+a {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px 18px 18px;
+  border-radius: 22px;
+  border: 2px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  background: radial-gradient(110% 60% at 50% 18%, var(--glow), var(--night));
+  color: inherit;
+  text-decoration: none;
+  transition: transform .18s, border-color .18s, box-shadow .18s;
+}
+.drive { transform: translate(96px, 112px) rotate(72deg); }
+.fly1 { transform: translate(95px, 90px); }
+.fly2 { transform: translate(155px, 57px); }
+a:hover, a:focus-visible { transform: translateY(-4px); border-color: var(--accent); box-shadow: 0 10px 40px color-mix(in srgb, var(--accent) 28%, transparent); }
+a:focus-visible { outline: 3px solid #FFD23F; outline-offset: 3px; }
+svg { width: 100%; height: 150px; }
+h2 { font-size: 27px; line-height: 1; letter-spacing: .05em; color: var(--accent); }
+.algo { font-size: 13px; color: #C9C2EE; }
+.algo b { display: block; margin: 4px 0 2px; color: #EDEBFF; font-size: 14px; }
+dl { display: flex; justify-content: center; gap: 40px; margin-top: auto; padding-top: 8px; font-size: 13px; color: #C9C2EE; }
+dd { font-size: 28px; line-height: 1.1; }
+.you { color: #FFD23F; }
+.ai { color: #B8A9FF; }
+.won .you::after { content: ' ★'; font-size: .7em; }
+
+/* Téléphone : dessin à gauche du texte, pour voir les six jeux sans défiler longtemps. */
+@media (max-width: 619px), (max-height: 480px) {
+  body { padding: 18px 12px calc(20px + env(safe-area-inset-bottom)); }
+  .score { margin-top: 4px; font-size: 40px; }
+  #verdict { margin: 4px 0 16px; }
+  ul { gap: 12px; grid-auto-columns: minmax(0, 1fr); }
+  a { display: grid; grid-template-columns: 112px minmax(0, 1fr); column-gap: 12px; row-gap: 3px; padding: 12px 14px 12px 8px; text-align: left; align-content: center; }
+  svg { grid-row: 1 / 5; width: 168px; height: 105px; margin-left: -28px; align-self: center; clip-path: inset(0 28px); }
+  h2 { font-size: 22px; }
+  p { font-size: 14px; line-height: 1.35; }
+  .algo, .algo b { font-size: 12px; }
+  .algo b { display: inline; margin: 0 4px 0 0; }
+  dl { justify-content: flex-start; gap: 22px; padding-top: 4px; font-size: 12px; }
+  dl div { display: flex; align-items: baseline; gap: 7px; }
+  dd { font-size: 21px; }
+}
+@media (hover: none) { a:hover { transform: none; } a:active { transform: scale(.98); } }
+
+@media (prefers-reduced-motion: no-preference) {
+  .spin { animation: spin 5s linear infinite; }
+  .turn { animation: turn 4s cubic-bezier(.6, 0, .3, 1) infinite; }
+  .drive { animation: drive 3.4s ease-in-out infinite; }
+  .fly1 { animation: fly1 3s ease-in-out infinite; }
+  .fly2 { animation: fly2 3.6s ease-in-out infinite; }
+  .rise { animation: rise 2.6s cubic-bezier(.2, .7, .3, 1) infinite; }
+  .swing { transform-origin: 62px 34px; animation: swing 2.2s ease-in-out infinite alternate; }
+}
+@keyframes drive { 0% { transform: translate(70px, 175px) rotate(0); } 35% { transform: translate(96px, 112px) rotate(72deg); } 65% { transform: translate(163px, 76px) rotate(38deg); } to { transform: translate(164px, -45px) rotate(-6deg); } }
+@keyframes fly1 { from { transform: translate(78px, 100px); } 80%, to { transform: translate(112px, 80px); } }
+@keyframes fly2 { from { transform: translate(174px, 46px); } 80%, to { transform: translate(136px, 68px); } }
+@keyframes rise { 0%, 25% { transform: translateY(92px); } 60%, to { transform: translateY(40px); } }
+@keyframes spin { to { transform: rotate(1turn); } }
+@keyframes turn { 0%, 40% { transform: rotate(0); } 50%, 90% { transform: rotate(60deg); } to { transform: rotate(180deg); } }
+@keyframes swing { from { transform: rotate(12deg); } to { transform: rotate(-38deg); } }

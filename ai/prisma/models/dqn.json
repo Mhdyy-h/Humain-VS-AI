@@ -1,0 +1,119 @@
+[
+ {
+  "step": 0,
+  "seconds": 1,
+  "passed_mean": 4.2,
+  "score_median": 2,
+  "score_max": 15,
+  "cracks_mean": 3.0,
+  "finished_pct": 0.0
+ },
+ {
+  "step": 5000,
+  "seconds": 2,
+  "passed_mean": 4.2,
+  "score_median": 2,
+  "score_max": 15,
+  "cracks_mean": 3.0,
+  "finished_pct": 0.0
+ },
+ {
+  "step": 10000,
+  "seconds": 23,
+  "passed_mean": 20.2,
+  "score_median": 22,
+  "score_max": 86,
+  "cracks_mean": 3.0,
+  "finished_pct": 0.0
+ },
+ {
+  "step": 20000,
+  "seconds": 69,
+  "passed_mean": 51.8,
+  "score_median": 91,
+  "score_max": 550,
+  "cracks_mean": 3.0,
+  "finished_pct": 0.0
+ },
+ {
+  "step": 35000,
+  "seconds": 139,
+  "passed_mean": 29.1,
+  "score_median": 41,
+  "score_max": 406,
+  "cracks_mean": 3.0,
+  "finished_pct": 0.0
+ },
+ {
+  "step": 50000,
+  "seconds": 207,
+  "passed_mean": 37.2,
+  "score_median": 85,
+  "score_max": 286,
+  "cracks_mean": 3.0,
+  "finished_pct": 0.0
+ },
+ {
+  "step": 75000,
+  "seconds": 385,
+  "passed_mean": 300.3,
+  "score_median": 1080,
+  "score_max": 1149,
+  "cracks_mean": 0.0,
+  "finished_pct": 100.0
+ },
+ {
+  "step": 100000,
+  "seconds": 433,
+  "passed_mean": 300.3,
+  "score_median": 1167,
+  "score_max": 1253,
+  "cracks_mean": 0.0,
+  "finished_pct": 100.0
+ },
+ {
+  "step": 125000,
+  "seconds": 545,
+  "passed_mean": 300.3,
+  "score_median": 1082,
+  "score_max": 1158,
+  "cracks_mean": 0.0,
+  "finished_pct": 100.0
+ },
+ {
+  "step": 150000,
+  "seconds": 668,
+  "passed_mean": 300.3,
+  "score_median": 1304,
+  "score_max": 1370,
+  "cracks_mean": 0.0,
+  "finished_pct": 100.0
+ },
+ {
+  "step": 200000,
+  "seconds": 912,
+  "passed_mean": 300.3,
+  "score_median": 1214,
+  "score_max": 1293,
+  "cracks_mean": 0.0,
+  "finished_pct": 100.0
+ },
+ {
+  "step": 250000,
+  "seconds": 1152,
+  "passed_mean": 300.3,
+  "score_median": 1502,
+  "score_max": 1586,
+  "cracks_mean": 0.0,
+  "finished_pct": 100.0
+ },
+ {
+  "step": 300000,
+  "seconds": 1389,
+  "passed_mean": 300.3,
+  "score_median": 1551,
+  "score_max": 1638,
+  "cracks_mean": 0.0,
+  "finished_pct": 100.0
+ }
+]

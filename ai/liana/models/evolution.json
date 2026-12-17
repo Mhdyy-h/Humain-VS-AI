@@ -1,0 +1,282 @@
+[
+ {
+  "generation": 0,
+  "seconds": 4,
+  "passed_mean": 20.4,
+  "score_median": 26,
+  "score_max": 49,
+  "finished_pct": 0.0
+ },
+ {
+  "generation": 1,
+  "seconds": 8,
+  "passed_mean": 26.9,
+  "score_median": 33,
+  "score_max": 72,
+  "finished_pct": 0.0
+ },
+ {
+  "generation": 2,
+  "seconds": 12,
+  "passed_mean": 31.7,
+  "score_median": 40,
+  "score_max": 132,
+  "finished_pct": 0.0
+ },
+ {
+  "generation": 3,
+  "seconds": 17,
+  "passed_mean": 31.7,
+  "score_median": 40,
+  "score_max": 132,
+  "finished_pct": 0.0
+ },
+ {
+  "generation": 4,
+  "seconds": 22,
+  "passed_mean": 31.7,
+  "score_median": 40,
+  "score_max": 132,
+  "finished_pct": 0.0
+ },
+ {
+  "generation": 5,
+  "seconds": 27,
+  "passed_mean": 29.8,
+  "score_median": 39,
+  "score_max": 89,
+  "finished_pct": 0.0
+ },
+ {
+  "generation": 10,
+  "seconds": 50,
+  "passed_mean": 41.0,
+  "score_median": 54,
+  "score_max": 129,
+  "finished_pct": 0.0
+ },
+ {
+  "generation": 15,
+  "seconds": 83,
+  "passed_mean": 41.2,
+  "score_median": 53,
+  "score_max": 101,
+  "finished_pct": 0.0
+ },
+ {
+  "generation": 20,
+  "seconds": 117,
+  "passed_mean": 39.3,
+  "score_median": 47,
+  "score_max": 103,
+  "finished_pct": 0.0
+ },
+ {
+  "generation": 25,
+  "seconds": 152,
+  "passed_mean": 44.6,
+  "score_median": 59,
+  "score_max": 93,
+  "finished_pct": 0.0
+ },
+ {
+  "generation": 30,
+  "seconds": 190,
+  "passed_mean": 48.9,
+  "score_median": 63,
+  "score_max": 115,
+  "finished_pct": 0.0
+ },
+ {
+  "generation": 35,
+  "seconds": 225,
+  "passed_mean": 43.3,
+  "score_median": 54,
+  "score_max": 96,
+  "finished_pct": 0.0
+ },
+ {
+  "generation": 40,
+  "seconds": 262,
+  "passed_mean": 55.9,
+  "score_median": 65,
+  "score_max": 118,
+  "finished_pct": 0.0
+ },
+ {
+  "generation": 45,
+  "seconds": 310,
+  "passed_mean": 62.3,
+  "score_median": 69,
+  "score_max": 155,
+  "finished_pct": 0.0
+ },
+ {
+  "generation": 50,
+  "seconds": 360,
+  "passed_mean": 71.8,
+  "score_median": 79,
+  "score_max": 210,
+  "finished_pct": 0.0
+ },
+ {
+  "generation": 55,
+  "seconds": 417,
+  "passed_mean": 78.0,
+  "score_median": 82,
+  "score_max": 239,
+  "finished_pct": 1.0
+ },
+ {
+  "generation": 60,
+  "seconds": 474,
+  "passed_mean": 74.0,
+  "score_median": 77,
+  "score_max": 194,
+  "finished_pct": 0.0
+ },
+ {
+  "generation": 65,
+  "seconds": 528,
+  "passed_mean": 87.3,
+  "score_median": 95,
+  "score_max": 234,
+  "finished_pct": 0.0
+ },
+ {
+  "generation": 70,
+  "seconds": 585,
+  "passed_mean": 108.2,
+  "score_median": 108,
+  "score_max": 241,
+  "finished_pct": 10.0
+ },
+ {
+  "generation": 75,
+  "seconds": 649,
+  "passed_mean": 111.2,
+  "score_median": 119,
+  "score_max": 276,
+  "finished_pct": 7.0
+ },
+ {
+  "generation": 80,
+  "seconds": 724,
+  "passed_mean": 136.6,
+  "score_median": 158,
+  "score_max": 250,
+  "finished_pct": 37.0
+ },
+ {
+  "generation": 85,
+  "seconds": 794,
+  "passed_mean": 129.6,
+  "score_median": 148,
+  "score_max": 258,
+  "finished_pct": 28.0
+ },
+ {
+  "generation": 90,
+  "seconds": 867,
+  "passed_mean": 118.4,
+  "score_median": 127,
+  "score_max": 251,
+  "finished_pct": 14.0
+ },
+ {
+  "generation": 95,
+  "seconds": 945,
+  "passed_mean": 144.0,
+  "score_median": 175,
+  "score_max": 261,
+  "finished_pct": 36.0
+ },
+ {
+  "generation": 100,
+  "seconds": 1069,
+  "passed_mean": 137.6,
+  "score_median": 161,
+  "score_max": 268,
+  "finished_pct": 28.0
+ },
+ {
+  "generation": 105,
+  "seconds": 1164,
+  "passed_mean": 174.2,
+  "score_median": 228,
+  "score_max": 274,
+  "finished_pct": 65.0
+ },
+ {
+  "generation": 110,
+  "seconds": 1206,
+  "passed_mean": 181.9,
+  "score_median": 230,
+  "score_max": 278,
+  "finished_pct": 79.0
+ },
+ {
+  "generation": 115,
+  "seconds": 1313,
+  "passed_mean": 173.3,
+  "score_median": 228,
+  "score_max": 272,
+  "finished_pct": 61.0
+ },
+ {
+  "generation": 120,
+  "seconds": 1426,
+  "passed_mean": 187.8,
+  "score_median": 238,
+  "score_max": 272,
+  "finished_pct": 82.0
+ },
+ {
+  "generation": 125,
+  "seconds": 1548,
+  "passed_mean": 164.4,
+  "score_median": 243,
+  "score_max": 280,
+  "finished_pct": 62.0
+ },
+ {
+  "generation": 130,
+  "seconds": 1673,
+  "passed_mean": 191.8,
+  "score_median": 249,
+  "score_max": 305,
+  "finished_pct": 89.0
+ },
+ {
+  "generation": 135,
+  "seconds": 1804,
+  "passed_mean": 196.6,
+  "score_median": 253,
+  "score_max": 295,
+  "finished_pct": 93.0
+ },
+ {
+  "generation": 140,
+  "seconds": 1935,
+  "passed_mean": 187.4,
+  "score_median": 260,
+  "score_max": 296,
+  "finished_pct": 86.0
+ },
+ {
+  "generation": 145,
+  "seconds": 2070,
+  "passed_mean": 192.5,
+  "score_median": 259,
+  "score_max": 333,
+  "finished_pct": 88.0
+ },
+ {
+  "generation": 150,
+  "seconds": 2182,
+  "passed_mean": 182.0,
+  "score_median": 266,
+  "score_max": 316,
+  "finished_pct": 77.0
+ }
+]

@@ -1,0 +1,189 @@
+[
+ {
+  "step": 0,
+  "passed_mean": 1.6,
+  "passed_p10": 1,
+  "passed_median": 1,
+  "passed_p90": 3,
+  "score_at_30": 3.2,
+  "score_median": 2,
+  "seconds_median": 3.7,
+  "finished_pct": 0.0
+ },
+ {
+  "step": 10000,
+  "passed_mean": 3.0,
+  "passed_p10": 0,
+  "passed_median": 2,
+  "passed_p90": 8,
+  "score_at_30": 4.5,
+  "score_median": 3,
+  "seconds_median": 4.8,
+  "finished_pct": 0.0
+ },
+ {
+  "step": 20000,
+  "passed_mean": 2.9,
+  "passed_p10": 1,
+  "passed_median": 2,
+  "passed_p90": 6,
+  "score_at_30": 3.6,
+  "score_median": 2,
+  "seconds_median": 4.8,
+  "finished_pct": 0.0
+ },
+ {
+  "step": 35000,
+  "passed_mean": 5.0,
+  "passed_p10": 2,
+  "passed_median": 4,
+  "passed_p90": 10,
+  "score_at_30": 7.2,
+  "score_median": 6,
+  "seconds_median": 6.9,
+  "finished_pct": 0.0
+ },
+ {
+  "step": 50000,
+  "passed_mean": 2.8,
+  "passed_p10": 1,
+  "passed_median": 2,
+  "passed_p90": 6,
+  "score_at_30": 4.1,
+  "score_median": 2,
+  "seconds_median": 4.8,
+  "finished_pct": 0.0
+ },
+ {
+  "step": 75000,
+  "passed_mean": 3.1,
+  "passed_p10": 1,
+  "passed_median": 2,
+  "passed_p90": 6,
+  "score_at_30": 4.5,
+  "score_median": 3,
+  "seconds_median": 4.8,
+  "finished_pct": 0.0
+ },
+ {
+  "step": 100000,
+  "passed_mean": 1.9,
+  "passed_p10": 1,
+  "passed_median": 2,
+  "passed_p90": 4,
+  "score_at_30": 2.1,
+  "score_median": 2,
+  "seconds_median": 4.8,
+  "finished_pct": 0.0
+ },
+ {
+  "step": 110000,
+  "passed_mean": 2.2,
+  "passed_p10": 1,
+  "passed_median": 2,
+  "passed_p90": 4,
+  "score_at_30": 3.1,
+  "score_median": 2,
+  "seconds_median": 4.8,
+  "finished_pct": 0.0
+ },
+ {
+  "step": 120000,
+  "passed_mean": 2.4,
+  "passed_p10": 1,
+  "passed_median": 2,
+  "passed_p90": 4,
+  "score_at_30": 3.5,
+  "score_median": 3,
+  "seconds_median": 4.8,
+  "finished_pct": 0.0
+ },
+ {
+  "step": 130000,
+  "passed_mean": 4.5,
+  "passed_p10": 1,
+  "passed_median": 3,
+  "passed_p90": 9,
+  "score_at_30": 7.5,
+  "score_median": 5,
+  "seconds_median": 5.9,
+  "finished_pct": 0.0
+ },
+ {
+  "step": 140000,
+  "passed_mean": 2.3,
+  "passed_p10": 1,
+  "passed_median": 2,
+  "passed_p90": 4,
+  "score_at_30": 2.9,
+  "score_median": 2,
+  "seconds_median": 4.8,
+  "finished_pct": 0.0
+ },
+ {
+  "step": 150000,
+  "passed_mean": 7.5,
+  "passed_p10": 2,
+  "passed_median": 7,
+  "passed_p90": 13,
+  "score_at_30": 13.3,
+  "score_median": 13,
+  "seconds_median": 10.1,
+  "finished_pct": 0.0
+ },
+ {
+  "step": 200000,
+  "passed_mean": 13.4,
+  "passed_p10": 10,
+  "passed_median": 12,
+  "passed_p90": 19,
+  "score_at_30": 23.8,
+  "score_median": 22,
+  "seconds_median": 14.4,
+  "finished_pct": 0.0
+ },
+ {
+  "step": 350000,
+  "passed_mean": 17.4,
+  "passed_p10": 10,
+  "passed_median": 16,
+  "passed_p90": 25,
+  "score_at_30": 31.6,
+  "score_median": 29,
+  "seconds_median": 17.6,
+  "finished_pct": 0.0
+ },
+ {
+  "step": 500000,
+  "passed_mean": 15.4,
+  "passed_p10": 10,
+  "passed_median": 14,
+  "passed_p90": 25,
+  "score_at_30": 30.9,
+  "score_median": 28,
+  "seconds_median": 15.9,
+  "finished_pct": 0.0
+ },
+ {
+  "step": 750000,
+  "passed_mean": 6.3,
+  "passed_p10": 0,
+  "passed_median": 5,
+  "passed_p90": 14,
+  "score_at_30": 13.0,
+  "score_median": 13,
+  "seconds_median": 8.5,
+  "finished_pct": 0.0
+ },
+ {
+  "step": 1000000,
+  "passed_mean": 7.3,
+  "passed_p10": 4,
+  "passed_median": 6,
+  "passed_p90": 13,
+  "score_at_30": 18.0,
+  "score_median": 15,
+  "seconds_median": 9.0,
+  "finished_pct": 0.0
+ }
+]
